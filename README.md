@@ -155,7 +155,7 @@ Logging in with `admin` / `Gazette2026!` lands directly on the staff dashboard o
 
 - **3 drafts**, **128 published** articles and **1 pending review**.
 - A draft list that starts with "Two Strangers Spotted Casing Downtown Storefronts", "Winter Farmers Market Vendor List Finalized" and "City Council Budget Follow-Up".
-- A flag shown in the banner at the top of the dashboard: `THM{WEBSITE_HACKED001}`. In the screenshot below the banner is covered, because the source image was already redacted.
+- A "FLAG CAPTURED" banner at the top of the dashboard showing `THM{WEBSITE_HACKED001}`.
 
 ![Admin dashboard after login](images/05-admin-dashboard.png)
 
